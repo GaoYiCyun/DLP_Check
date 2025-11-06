@@ -1,0 +1,7 @@
+{
+  "rules": "/home/ad/Project/Github/Regex.xlsx",
+  "target": "/home/ad/Project/Github/test",
+  "output": "/home/ad/Project/Github/report.xlsx",
+  "extensions": [".txt", ".pdf", ".docx", ".xlsx", ".xls", ".csv"],
+  "log_level": "INFO"
+}
